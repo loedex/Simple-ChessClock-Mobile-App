@@ -76,7 +76,7 @@ Make sure you have the following installed before you begin:
 Open a terminal (or Git Bash on Windows) and run:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/chess-clock-timer.git
+git clone https://github.com/loedex/Chess-Clock-Android-App.git
 ```
 
 > 🔁 Replace `YOUR_USERNAME` with your actual GitHub username and `chess-clock-timer` with your exact repository name.
@@ -145,11 +145,13 @@ chess-clock-timer/
 
 ## 🙏 Acknowledgments
 
-- **[Your Partner's Full Name]** — Huge thanks to my project partner for their collaboration, ideas, and hard work throughout the semester. This project wouldn't have come together without them.
 
-- **[Your Professor's Name / Course Name]** — Thank you for the guidance and for designing a course that pushed us to build something real.
+- **[Mam Wajeeha Azmat / SE-512 (Mobile Application Development)]** — Thank you for the guidance and for designing a course that pushed us to build something real.
 
 ---
+
+## Developer
+- **Husnain Ahmad - 2023-ag-9958(BS-SE6thM2)**
 
 ## 📄 License
 
