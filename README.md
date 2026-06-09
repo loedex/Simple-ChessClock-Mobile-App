@@ -38,8 +38,8 @@ This project was built as a **semester capstone for a Mobile Application Develop
 
 ## 📸 Screenshots
 
-> 💡 _Drop your screenshots below by replacing each placeholder comment with a Markdown image tag:_
-> `![Description](screenshots/your-image-name.png)`
+
+> ![Description](https://drive.google.com/file/d/135P8RbTLZut_CcDEQp8NvlyjPtziMxFz/view?usp=sharing)
 
 <br>
 
